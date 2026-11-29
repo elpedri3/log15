@@ -1,0 +1,37 @@
+name: fb_sales_pos
+description: تطبيق أندرويد متكامل لتسيير مبيعات صفحة فيسبوك والمحل، المخزون، الباركود، الروتور، والفائدة الصافية.
+publish_to: 'none'
+version: 2.5.0+14
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  url_launcher: ^6.3.1
+  mobile_scanner: ^5.2.3
+  image_picker: ^1.1.2
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/logo.jpg"
+  adaptive_icon_background: "#FDF6F7"
+  adaptive_icon_foreground: "assets/logo.jpg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.jpg
